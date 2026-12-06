@@ -3,7 +3,7 @@
 只推你选的一组 UP 的投稿。不是"把关注流筛一遍"，而是**按 UP 逐个拉最新投稿**，
 所以一个月才发一条的 UP 也不会被发得勤的挤掉。
 
-页面只绑内网/tailnet：`http://<tailnet-ip>:8100`。本机 IP 放在 `local_config.py`，不进仓库。
+页面只绑内网/tailnet：`http://<tailnet-ip>:80`。本机 IP 放在 `local_config.py`，不进仓库。
 代码：[Snownamida/bilibili-river](https://github.com/Snownamida/bilibili-river)（MIT）。
 
 ## 原理
@@ -29,7 +29,7 @@
 ```python
 # local_config.py
 HOST = "100.x.x.x"   # 只绑 tailnet / 内网
-PORT = 8100
+PORT = 80
 ```
 
 常用参数在 `config.py`：

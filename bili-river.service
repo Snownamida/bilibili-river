@@ -6,8 +6,6 @@ Wants=network-online.target tailscaled.service
 [Service]
 Type=simple
 User=ubuntu
-AmbientCapabilities=CAP_NET_BIND_SERVICE
-CapabilityBoundingSet=CAP_NET_BIND_SERVICE
 WorkingDirectory=/home/ubuntu/bilibili-river
 ExecStart=/usr/bin/python3 server.py
 Restart=always
